@@ -6,6 +6,7 @@ I’m an independent researcher and open-source tool builder in Almaty. I study 
 
 - **[Kazakhstan–China border crossing times](https://agendamcp.dpdns.org/research/kazakhstan-china-border-crossing-times).** An independent replay of published CAREC data for Nur Zholy, Horgos and Altynkol. See the chart, [reproducible data](https://agendamcp.dpdns.org/research/kazakhstan-china-border-crossing-times.json), and why two figures for Altynkol shouldn’t be combined without checking their scope.
 - **[eCMR D25A: when valid XML loses a carrier](https://agendamcp.dpdns.org/research/ecmr-d25a-handoff).** A synthetic freight-data handoff. Nine of 18 pairs contained a discrepancy that passed schema validation but was flagged by field comparison. [Run the replay or inspect the XML pairs](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill/tree/main/examples/ecmr-d25a-handoff). This is a demonstration, not a live pilot.
+- **[CIM/SMGS rail handoff quality check](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill/tree/main/examples/cim-smgs-handoff).** A reader for a public UN reference XML and a separate 27-case synthetic test of missing, reordered and changed goods lines. No operator data or interoperability claim.
 - **[Aktau Port financing](https://agendamcp.dpdns.org/research/aktau-port-financing).** What published loan and grant ceilings tell us, and what still needs checking in the signed financing documents.
 
 ## Tools you can try
