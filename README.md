@@ -1,20 +1,19 @@
 # Vassiliy Lakhonin
 
-I build open-source tools that help people trace AI outputs to their sources and verify what an agent is allowed to do. I’m exploring where these tools are most useful in Central Asian policy and transport research.
+I’m an independent researcher and open-source tool builder in Almaty. I study Central Asian trade and transport corridors, and build tools for checking evidence and agent permissions. I’m testing where these tools help most: reviewing a research claim, updating a client memo, or checking whether shipment data survived a handoff.
 
-## Start here
+## Start with a worked case
 
-| If you want to… | Try this |
-| --- | --- |
-| **See a worked infrastructure case** | [Aktau Port financing](https://agendamcp.dpdns.org/research/aktau-port-financing). A public-source case on what loan and grant figures tell us, and what still needs checking in the signed financing documents. |
-| **Check a citation or number in an AI answer** | [Agenda Intelligence MD](https://github.com/vassiliylakhonin/agenda-intelligence-md) flags issues in the source material you supply. [Try one claim](https://output-verification.agendamcp.dpdns.org/#one-claim-review). It helps a reviewer; it doesn’t independently establish whether a claim is true. |
-| **Verify whether an agent may take an action** | [Vizier](https://github.com/vassiliylakhonin/vizier) checks signed permissions for a proposed action and returns a receipt tied to that request. [Try a missing-grant example](https://vizier.agendamcp.dpdns.org/playground#missing-grant). Your integration enforces the decision. |
+- **[Kazakhstan–China border crossing times](https://agendamcp.dpdns.org/research/kazakhstan-china-border-crossing-times).** An independent replay of published CAREC data for Nur Zholy, Horgos and Altynkol. See the chart, [reproducible data](https://agendamcp.dpdns.org/research/kazakhstan-china-border-crossing-times.json), and why two figures for Altynkol shouldn’t be combined without checking their scope.
+- **[eCMR D25A: when valid XML loses a carrier](https://agendamcp.dpdns.org/research/ecmr-d25a-handoff).** A synthetic freight-data handoff. Nine of 18 pairs contained a discrepancy that passed schema validation but was flagged by field comparison. [Run the replay or inspect the XML pairs](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill/tree/main/examples/ecmr-d25a-handoff). This is a demonstration, not a live pilot.
+- **[Aktau Port financing](https://agendamcp.dpdns.org/research/aktau-port-financing).** What published loan and grant ceilings tell us, and what still needs checking in the signed financing documents.
 
-## What I’m testing now
+## Tools you can try
 
-Can a consultant update a client memo on a Central Asian transport project without starting the source review from scratch? I’m testing a simple format: what changed, which primary document shows it, and what remains unverified. A tender notice is not a works award, and a financing approval is not a disbursement.
+- **[Agenda Intelligence MD](https://github.com/vassiliylakhonin/agenda-intelligence-md):** check whether supplied sources support an AI citation, quotation or number. [Try one claim](https://output-verification.agendamcp.dpdns.org/#one-claim-review).
+- **[Vizier](https://github.com/vassiliylakhonin/vizier):** verify signed permissions before an agent takes a proposed action. [Try a missing-permission example](https://vizier.agendamcp.dpdns.org/playground#missing-grant).
 
-If you work on transport corridors, infrastructure investment or regional policy and have a real case, [tell me what decision you’re trying to make](https://agendamcp.dpdns.org/work-with-vassiliy#central-asia-research).
+I’m open to remote research and short consulting assignments on Central Asian trade, transport and evidence quality. [Send me the question you need to answer](https://agendamcp.dpdns.org/work-with-vassiliy#contact).
 
 <details>
 <summary>Research skills, prototypes and protocol contributions</summary>
