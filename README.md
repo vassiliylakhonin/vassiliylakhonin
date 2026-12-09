@@ -4,16 +4,19 @@ I’m an independent researcher and open-source tool builder in Almaty. I study 
 
 ## Start with a worked case
 
+- **[Mointy–Kyzylzhar railway](https://agendamcp.dpdns.org/research/mointy-kyzylzhar-railway).** Why published documents give two route lengths, 322.3 km and 366 km, and why financing and joined track are not proof that the railway is open to freight.
 - **[Kazakhstan–China border crossing times](https://agendamcp.dpdns.org/research/kazakhstan-china-border-crossing-times).** An independent replay of published CAREC data for Nur Zholy, Horgos and Altynkol. See the chart, [reproducible data](https://agendamcp.dpdns.org/research/kazakhstan-china-border-crossing-times.json), and why two figures for Altynkol shouldn’t be combined without checking their scope.
 - **[eCMR D25A: when valid XML loses a carrier](https://agendamcp.dpdns.org/research/ecmr-d25a-handoff).** A synthetic freight-data handoff. Of 20 fictional handoffs, 11 passed schema validation but still needed review for a changed or missing field or an ambiguous line match. [Run the replay or inspect the XML pairs](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill/tree/main/examples/ecmr-d25a-handoff). This is a demonstration, not a live pilot.
 - **[CIM/SMGS rail handoff quality check](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill/tree/main/examples/cim-smgs-handoff).** A reader for a public UN reference XML and a separate 27-case synthetic test of missing, reordered and changed goods lines. No operator data or interoperability claim.
 - **[Copper shipment traceability](https://agendamcp.dpdns.org/research/copper-shipment-evidence).** A synthetic case showing why a different timestamp offset is not evidence that loading happened after departure. [Inspect the downloadable JSON](https://agendamcp.dpdns.org/research/copper-shipment-evidence.json). No origin verification or shipment approval.
 - **[Aktau Port financing](https://agendamcp.dpdns.org/research/aktau-port-financing).** What published loan and grant ceilings tell us, and what still needs checking in the signed financing documents.
 
+[Browse the research cases and tools](https://agendamcp.dpdns.org/project-directory).
+
 ## Tools you can try
 
-- **[Agenda Intelligence MD](https://github.com/vassiliylakhonin/agenda-intelligence-md):** check whether supplied sources support an AI citation, quotation or number. [Try one claim](https://output-verification.agendamcp.dpdns.org/#one-claim-review).
-- **[Vizier](https://github.com/vassiliylakhonin/vizier):** verify signed permissions before an agent takes a proposed action. [Try a missing-permission example](https://vizier.agendamcp.dpdns.org/playground#missing-grant).
+- **[Agenda Intelligence MD](https://github.com/vassiliylakhonin/agenda-intelligence-md):** flags missing citations, altered quotations and numbers that do not match supplied excerpts. It does not verify factual truth. [Try one claim](https://output-verification.agendamcp.dpdns.org/#one-claim-review) or [install v1.27.2 from PyPI](https://pypi.org/project/agenda-intelligence-md/1.27.2/).
+- **[Vizier](https://github.com/vassiliylakhonin/vizier):** check a proposed agent action against a signed grant. Blocking the action requires an enforcement integration. [Try a missing-permission example](https://vizier.agendamcp.dpdns.org/playground#missing-grant).
 
 I’m open to remote research and short consulting assignments on Central Asian trade, transport and evidence quality. [Send me the question you need to answer](https://agendamcp.dpdns.org/work-with-vassiliy#contact).
 
