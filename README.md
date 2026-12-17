@@ -2,7 +2,7 @@
 
 I’m an independent researcher and open-source tool builder based in Almaty. At DAI, I coordinated programme delivery across five Central Asian countries and later led monitoring and evaluation across four. Today I research trade, transport and infrastructure in the region and build tools to check source evidence and agent permissions.
 
-[Work with me](https://agendamcp.dpdns.org/work-with-vassiliy#contact) · [Research and tools](https://agendamcp.dpdns.org/project-directory) · [LinkedIn](https://www.linkedin.com/in/vassiliy-lakhonin/)
+[Work with me](https://agendamcp.dpdns.org/work-with-vassiliy#contact) · [Research and tools](https://agendamcp.dpdns.org/project-directory) · [LinkedIn](https://www.linkedin.com/in/vassiliy-lakhonin/) · [ORCID: 0000-0002-7967-8150](https://orcid.org/0000-0002-7967-8150)
 
 ## Start with a worked case
 
