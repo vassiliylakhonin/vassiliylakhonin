@@ -2,7 +2,7 @@
 
 I’m an independent researcher and open-source tool builder based in Almaty. At DAI, I coordinated programme delivery across five Central Asian countries and later led monitoring and evaluation across four. Today I research trade, transport and infrastructure in the region and build tools to check source evidence and agent permissions.
 
-[Work with me](https://agendamcp.dpdns.org/work-with-vassiliy#contact) · [Research and tools](https://agendamcp.dpdns.org/project-directory) · [LinkedIn](https://www.linkedin.com/in/vassiliy-lakhonin/) · [ORCID: 0000-0002-7967-8150](https://orcid.org/0000-0002-7967-8150)
+[Work with me](https://agendamcp.dpdns.org/work-with-vassiliy?utm_source=github&utm_medium=referral&utm_campaign=github_profile#contact) · [Research and tools](https://agendamcp.dpdns.org/project-directory?utm_source=github&utm_medium=referral&utm_campaign=github_profile) · [LinkedIn](https://www.linkedin.com/in/vassiliy-lakhonin/) · [ORCID: 0000-0002-7967-8150](https://orcid.org/0000-0002-7967-8150)
 
 ## Start with a worked case
 
@@ -14,13 +14,13 @@ I’m an independent researcher and open-source tool builder based in Almaty. At
 
 Before you submit a project report, I can compare its key figures with the underlying partner data and return a short list of discrepancies, missing evidence and questions to resolve. For freight and market-entry work, I can compare quotes to the same delivery point and flag what’s excluded or unconfirmed. See [a worked example comparing two freight quotes](https://agendamcp.dpdns.org/research/shipment-decision-card) with illustrative prices.
 
-I’m available remotely for short assignments. [Send the decision, deadline and what you need back](https://agendamcp.dpdns.org/work-with-vassiliy#contact). Please leave out confidential files until we agree how to share them.
+I’m available remotely for short assignments. [Send the decision, deadline and what you need back](https://agendamcp.dpdns.org/work-with-vassiliy?utm_source=github&utm_medium=referral&utm_campaign=github_profile#contact). Please leave out confidential files until we agree how to share them.
 
 ## Tools you can try
 
 - **[Agenda Intelligence MD](https://github.com/vassiliylakhonin/agenda-intelligence-md):** flags missing citations, altered quotations and figures not supported by the excerpts you supply. It does not verify factual truth. [Try one claim](https://output-verification.agendamcp.dpdns.org/#one-claim-review) · [Install from PyPI](https://pypi.org/project/agenda-intelligence-md/).
 - **[Vizier](https://github.com/vassiliylakhonin/vizier):** check a proposed agent action against a signed grant. Blocking the action requires an enforcement integration. [Try a missing-permission example](https://vizier.agendamcp.dpdns.org/playground#missing-grant).
-- **[Global Think Tank Analyst](https://github.com/vassiliylakhonin/global-think-tank-analyst):** structures policy and geopolitical risk memos around evidence, alternatives and uncertainty. [Download the GitHub release](https://github.com/vassiliylakhonin/global-think-tank-analyst/releases/latest).
+- **[Global Think Tank Analyst](https://github.com/vassiliylakhonin/global-think-tank-analyst):** structures policy and geopolitical risk memos around evidence, alternatives and uncertainty. [Install from PyPI](https://pypi.org/project/global-think-tank-analyst/) · [GitHub releases](https://github.com/vassiliylakhonin/global-think-tank-analyst/releases/latest).
 - **[Central Asia & Caspian](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill):** a research skill with reproducible freight-data examples and checks for what the available sources do and don’t support.
 
 <details>
