@@ -16,12 +16,17 @@ Before you submit a project report, I can compare its key figures with the under
 
 I’m available remotely for short assignments. [Send the decision, deadline and what you need back](https://agendamcp.dpdns.org/work-with-vassiliy?utm_source=github&utm_medium=referral&utm_campaign=github_profile#contact). Please leave out confidential files until we agree how to share them.
 
-## Tools you can try
+## Choose a tool for the job
 
-- **[Agenda Intelligence MD](https://github.com/vassiliylakhonin/agenda-intelligence-md):** flags missing citations, altered quotations and figures not supported by the excerpts you supply. It does not verify factual truth. [Try one claim](https://output-verification.agendamcp.dpdns.org/#one-claim-review) · [Install from PyPI](https://pypi.org/project/agenda-intelligence-md/).
-- **[Vizier](https://github.com/vassiliylakhonin/vizier):** check a proposed agent action against a signed grant. Blocking the action requires an enforcement integration. [Try a missing-permission example](https://vizier.agendamcp.dpdns.org/playground#missing-grant).
-- **[Global Think Tank Analyst](https://github.com/vassiliylakhonin/global-think-tank-analyst):** structures policy and geopolitical risk memos around evidence, alternatives and uncertainty. [Install from PyPI](https://pypi.org/project/global-think-tank-analyst/) · [GitHub releases](https://github.com/vassiliylakhonin/global-think-tank-analyst/releases/latest).
-- **[Central Asia & Caspian](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill):** a research skill with reproducible freight-data examples and checks for what the available sources do and don’t support.
+| If you need to… | Start here | Access and limits |
+| --- | --- | --- |
+| Check whether a report's quotations or figures match supplied source excerpts | [Agenda Intelligence MD](https://github.com/vassiliylakhonin/agenda-intelligence-md) · [Hosted one-claim demo](https://output-verification.agendamcp.dpdns.org/#one-claim-review) | Browser demo or [local Python package](https://pypi.org/project/agenda-intelligence-md/). Flags evidence gaps; does not establish factual truth. |
+| Check a proposed agent action against a signed grant | [Vizier](https://github.com/vassiliylakhonin/vizier) · [Hosted missing-grant demo](https://vizier.agendamcp.dpdns.org/playground#missing-grant) | The synthetic public example returns `BLOCK`. Anonymous evaluation cannot grant `ALLOW`; enforcement needs an authenticated integration. |
+| Structure a policy or geopolitical risk memo around sources and alternatives | [Global Think Tank Analyst](https://github.com/vassiliylakhonin/global-think-tank-analyst) · [Install from PyPI](https://pypi.org/project/global-think-tank-analyst/) | Local CLI and stdio MCP (`gtta mcp`). Checks memo structure and evidence boundaries, not the truth of the claims. |
+| Detect lost or changed freight fields after a system handoff | [Central Asia & Caspian](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill) · [Reproduce the eCMR test](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill/tree/main/examples/ecmr-d25a-handoff) | Local synthetic replay. Separate experimental MCP tools use supplied inputs only; no live screening or clearance. |
+| Review an assumption about a Gulf shipping route | [Gulf & Middle East](https://github.com/vassiliylakhonin/gulf-middle-east-hybrid-intelligence-skill) · [Illustrative Hormuz example](https://github.com/vassiliylakhonin/gulf-middle-east-hybrid-intelligence-skill/blob/main/examples/hormuz-shipping-disruption.md) | Local research example and experimental MCP; not live routing, insurance advice, or clearance. |
+
+For a short independent review rather than software setup, [send the decision and deadline](https://agendamcp.dpdns.org/work-with-vassiliy?utm_source=github&utm_medium=referral&utm_campaign=github_profile#contact), without confidential data.
 
 <details>
 <summary>More worked cases</summary>
