@@ -28,6 +28,8 @@ I’m available remotely for short assignments. [Send the decision, deadline and
 | Detect lost or changed freight fields after a system handoff | [Central Asia & Caspian](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill) · [Reproduce the eCMR test](https://github.com/vassiliylakhonin/central-asia-caspian-hybrid-intelligence-skill/tree/main/examples/ecmr-d25a-handoff) | Local synthetic replay. Separate experimental MCP tools use supplied inputs only; no live screening or clearance. |
 | Review an assumption about a Gulf shipping route | [Gulf & Middle East](https://github.com/vassiliylakhonin/gulf-middle-east-hybrid-intelligence-skill) · [Illustrative Hormuz example](https://github.com/vassiliylakhonin/gulf-middle-east-hybrid-intelligence-skill/blob/main/examples/hormuz-shipping-disruption.md) | Local research example and experimental MCP; not live routing, insurance advice, or clearance. |
 
+**[Ready-to-import n8n workflows](https://automationworkflows.io/seller/vassiliy-lakhonin).** Seven published templates for evidence review, payment and billing reconciliation, freight quote comparison, and tender document checks. Built around offline and native n8n test evidence; human review remains necessary.
+
 For a short independent review rather than software setup, [send the decision and deadline](https://agendamcp.dpdns.org/work-with-vassiliy?utm_source=github&utm_medium=referral&utm_campaign=github_profile#contact), without confidential data.
 
 <details>
